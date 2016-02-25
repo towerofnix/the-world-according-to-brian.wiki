@@ -27,3 +27,5 @@ Note that the continuation of a reporter block is a script with one input, where
 ## Today's new Snap! feature
 
 CALL / RUN ___ WITH CURRENT CONTINUATION calls or runs its input (which must be a script with one input) with the CALL / RUN...CONTINUATION block's continuation as its input value. Here's how you'd use it (if only we had lists):
+
+![mult](http://byob.berkeley.edu/mult.gif)
