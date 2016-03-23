@@ -1,4 +1,4 @@
-*See http://scratchforums.blob8108.net/forums/viewtopic.php?pid=372951#p372951, and http://scratchforums.blob8108.net/forums/viewtopic.php?pid=372934#p372934*
+*See: http://scratchforums.blob8108.net/forums/viewtopic.php?pid=372951#p372951, and http://scratchforums.blob8108.net/forums/viewtopic.php?pid=372934#p372934*
 
 > **cocoanut wrote:**
 >
