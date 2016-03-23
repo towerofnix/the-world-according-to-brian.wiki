@@ -1,3 +1,5 @@
+*See: http://scratchforums.blob8108.net/forums/viewtopic.php?pid=376915#p376915*
+
 > **shadow_7283 wrote:**
 >
 > I think the Scratch Team is being a little too cautious about including BYOB in normal Scratch. Sure it is advanced, but the same old features are still there. There isn't anything preventing anyone from doing anything they've done before. Perhaps there could be an option like the "show/hide motor blocks" in Scratch 1.4! It could be something like "show/hide BYOB functions". That way a new Scratch user doesn't dive into the first class procedures until they are ready.
