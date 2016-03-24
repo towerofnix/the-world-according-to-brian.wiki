@@ -11,6 +11,7 @@ Welcome to The World According To [Brian](https://www.cs.berkeley.edu/~bh/)!
 * [Pro languages](https://github.com/liam4/the-world-according-to-brian/wiki/Pro-Languages), and the issue with them
 * [Scratch team concerns](https://github.com/liam4/the-world-according-to-brian/wiki/Scratch-Team-concerns) with implementing parts of BYOB into Scratch
 * [Taking over the world with ideas](https://github.com/liam4/the-world-according-to-brian/wiki/Taking-over-the-world-with-ideas), and connecting with Flash
+* [Unobvious BYOB 3 features](https://github.com/liam4/the-world-according-to-brian/wiki/Unobvious-BYOB-3-features) explained by Jens
 
 ## List of other general world-related pages:
 
