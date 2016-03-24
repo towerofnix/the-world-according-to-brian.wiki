@@ -8,6 +8,7 @@ Welcome to The World According To [Brian](https://www.cs.berkeley.edu/~bh/)!
 * [Continuations](https://github.com/liam4/the-world-according-to-brian/wiki/Continuations), as well as multiple examples and a general guide to continuations
 * [Higher order functions](https://github.com/liam4/the-world-according-to-brian/wiki/Higher-order-functions), and an example of them
 * [Offstage sprites](https://github.com/liam4/the-world-according-to-brian/wiki/Offstage-sprites), the beginning of a collaboration, and the definition of windows
+* [Predicates vs. Booleans](https://github.com/liam4/the-world-according-to-brian/wiki/Predicates-vs.-Booleans)
 * [Pro languages](https://github.com/liam4/the-world-according-to-brian/wiki/Pro-Languages), and the issue with them
 * [Scratch team concerns](https://github.com/liam4/the-world-according-to-brian/wiki/Scratch-Team-concerns) with implementing parts of BYOB into Scratch
 * [Taking over the world with ideas](https://github.com/liam4/the-world-according-to-brian/wiki/Taking-over-the-world-with-ideas), and connecting with Flash
