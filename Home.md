@@ -1,5 +1,7 @@
 Welcome to The World According To [Brian](https://www.cs.berkeley.edu/~bh/)!
 
+(..oh, and [Jens](https://github.com/jmoenig/), occasionally)
+
 ## List of [Snap<em>!</em>](http://snap.berkeley.edu/), [BYOB](http://snap.berkeley.edu/old-byob.html), or [Scratch](https://scratch.mit.edu) related pages:
 
 * [BYOB3 speed improvements](https://github.com/liam4/the-world-according-to-brian/wiki/BYOB3-speed-improvements), and the issue with BYOB 2.99
