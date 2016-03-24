@@ -1,4 +1,4 @@
-*See: http://scratchforums.blob8108.net/forums/viewtopic.php?pid=376915#p376915*
+*(See: http://scratchforums.blob8108.net/forums/viewtopic.php?pid=376915#p376915)*
 
 > **shadow_7283 wrote:**
 >
