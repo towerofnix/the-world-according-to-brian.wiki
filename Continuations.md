@@ -1,6 +1,6 @@
 *See: http://scratchforums.blob8108.net/forums/viewtopic.php?id=34284&p=153#p952305*
 
-## Today's vocabulary word
+**<u>Today's vocabulary word</u>**
 
 In the script
 
@@ -24,7 +24,7 @@ is the script
 
 Note that the continuation of a reporter block is a script with one input, whereas the continuation of a command block is a script with no inputs.
 
-## Today's new Snap! feature
+**<u>Today's new Snap! feature</u>**
 
 CALL / RUN ___ WITH CURRENT CONTINUATION calls or runs its input (which must be a script with one input) with the CALL / RUN...CONTINUATION block's continuation as its input value. Here's how you'd use it (if only we had lists):
 
