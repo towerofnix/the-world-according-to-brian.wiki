@@ -8,7 +8,7 @@
 
 No, not stupid at all.
 
-You're quite rite, Scratch's sprites are objects. But they're only semi-objects.
+You're quite right, Scratch's sprites are objects. But they're only semi-objects.
 
 Object oriented programming rests on three legs. (There's a slide about this in the movie; the ideas are part of the SICP course I teach.) They are message passing, local state, and inheritance.
 
@@ -22,9 +22,9 @@ Part of the long-term BYOB plan for taking over the world is to bring sprites up
 
 So why have this other OOP mechanism? Three reasons I can think of offhand (although based on past performance I'll either forget one or think of another by the time I get to the end of the list).
 
-1. Sprites are kind of heavyweight. They have costumes and collision detection and all kinds of time-and-space-consuming bells and whistels. If all you want is a counter, you shouldn't need all that other stuff cluttering up your project.
+1. Sprites are kind of heavyweight. They have costumes and collision detection and all kinds of time-and-space-consuming bells and whistles. If all you want is a counter, you shouldn't need all that other stuff cluttering up your project.
 
-2. Dispatch-procedure OOP comes free if you have a lexically scoped language and you add lambda. A visually programmed language in which you physically drag a variable from its point of definition to where you want to use it can't help but be lexically scoped! [Actually this is a lie; OOP didn't work for a while in pre-alpha BYOB3 versions, because someone, either the Scratch Team or Jens, I'm not sure, thought it was okay to allocate frames ona stack like Those Other Languages. But since I knew it _should_ have been true, I made Jens fix it. ![:)](http://scratchforums.blob8108.net/forums/img/smilies/smile.png) ] Of course, the tutorial I'm going to have to write about this eventually isn't free. ![:(](http://scratchforums.blob8108.net/forums/img/smilies/sad.png)
+2. Dispatch-procedure OOP comes free if you have a lexically scoped language and you add lambda. A visually programmed language in which you physically drag a variable from its point of definition to where you want to use it can't help but be lexically scoped! [Actually this is a lie; OOP didn't work for a while in pre-alpha BYOB3 versions, because someone, either the Scratch Team or Jens, I'm not sure, thought it was okay to allocate frames on a stack like Those Other Languages. But since I knew it _should_ have been true, I made Jens fix it. ![:)](http://scratchforums.blob8108.net/forums/img/smilies/smile.png) ] Of course, the tutorial I'm going to have to write about this eventually isn't free. ![:(](http://scratchforums.blob8108.net/forums/img/smilies/sad.png)
 
 3. As a teacher, I think it's valuable for people learning about OOP to be able to look under the hood -- to see that OOP isn't some magic property you sprinkle on a language, but a fairly simple thing anyone can implement. Sprites are opaque (no puns about the ghost effect please) but dispatch procedure OOP is transparent.
 
