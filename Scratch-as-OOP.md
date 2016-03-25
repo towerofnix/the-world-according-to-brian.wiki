@@ -18,7 +18,7 @@ Sprites do have persistent local variables; full marks (sorry, comes from hangin
 
 And they don't have inheritance at all. There's no way to say "I want a sprite just like that one, except for these things" and have changes to the parent reflected in the child. And no way even to say "I want a sprite just like that one" within a program!
 
-Part of the long-term BYOB plan for taking over the world is to bring sprites up to full OOP status. We've already solved the message-passing problem; you can use the Sensing-palette [<var> OF <sprite>] block to get access to another sprite's methods; you can call them with arguments, you can get return values from them, you can launch one in a separate thread. We haven't made inheritance a priority because so many other people are already thinking about that, including the Scratch Team and the Panther gang. (Maybe we'll just steal their code without attribution -- JUST KIDDING!)
+Part of the long-term BYOB plan for taking over the world is to bring sprites up to full OOP status. We've already solved the message-passing problem; you can use the Sensing-palette [\<var\> OF \<sprite\>] block to get access to another sprite's methods; you can call them with arguments, you can get return values from them, you can launch one in a separate thread. We haven't made inheritance a priority because so many other people are already thinking about that, including the Scratch Team and the Panther gang. (Maybe we'll just steal their code without attribution -- JUST KIDDING!)
 
 So why have this other OOP mechanism? Three reasons I can think of offhand (although based on past performance I'll either forget one or think of another by the time I get to the end of the list).
 
