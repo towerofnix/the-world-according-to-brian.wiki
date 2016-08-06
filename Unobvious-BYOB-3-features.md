@@ -1,4 +1,4 @@
-*(By Jens; see: http://scratchforums.blob8108.net/forums/viewtopic.php?pid=377139#p377139)*
+*By Jens; see: http://scratchforums.blob8108.net/forums/viewtopic.php?pid=377139#p377139*
 
 You guys are soo awesome! Like Brian said: Keep those bug reports coming, then we'll soon have a more stable version. Let me just point you some non-obvious features that are new to BYOB 3:
 
