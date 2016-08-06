@@ -10,6 +10,7 @@ Welcome to The World According To [Brian](https://www.cs.berkeley.edu/~bh/)!
 * [Offstage sprites](https://github.com/liam4/the-world-according-to-brian/wiki/Offstage-sprites), the beginning of a collaboration, and the definition of windows
 * [Predicates vs. Booleans](https://github.com/liam4/the-world-according-to-brian/wiki/Predicates-vs.-Booleans)
 * [Pro languages](https://github.com/liam4/the-world-according-to-brian/wiki/Pro-Languages), and the issue with them
+* [ScratchCon 2016 (Day 1)](https://github.com/liam4/the-world-according-to-brian/wiki/ScratchCon-2016-(Day-1)), as well as [Day 2](https://github.com/liam4/the-world-according-to-brian/wiki/ScratchCon-2016-(Day-2)) and [Day 3](https://github.com/liam4/the-world-according-to-brian/wiki/ScratchCon-2016-(Day-3))
 * [Scratch team concerns](https://github.com/liam4/the-world-according-to-brian/wiki/Scratch-Team-concerns) with implementing parts of BYOB into Scratch
 * [Taking over the world with ideas](https://github.com/liam4/the-world-according-to-brian/wiki/Taking-over-the-world-with-ideas), and connecting with Flash
 * [Unobvious BYOB 3 features](https://github.com/liam4/the-world-according-to-brian/wiki/Unobvious-BYOB-3-features) explained by Jens
