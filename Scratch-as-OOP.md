@@ -28,4 +28,4 @@ So, why have this other OOP mechanism?  Three reasons I can think of offhand (al
 
 3.  As a teacher, I think it's valuable for people learning about OOP to be able to look under the hood --- to see that OOP isn't some magic property you sprinkle on a language, but a fairly simple thing anyone can implement.  Sprites are opaque (no puns about the ghost effect please) but dispatch procedure OOP is transparent.
 
-(Edit) 4. nXIII and fullmoon are finding it useful!
+4.  (Edit) nXIII and fullmoon are finding it useful!
