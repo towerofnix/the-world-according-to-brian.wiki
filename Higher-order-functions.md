@@ -1,4 +1,4 @@
-*See: http://scratchforums.blob8108.net/forums/viewtopic.php?pid=372936#p372936*
+*See: https://scratcharchive.asun.co/forums/viewtopic.php?pid=372936#p372936*
 
 Okay, some more on higher order functions:
 
