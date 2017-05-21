@@ -1,4 +1,4 @@
-*See: http://scratchforums.blob8108.net/forums/viewtopic.php?id=34284&p=153#p952305*
+*See: https://scratcharchive.asun.co/forums/viewtopic.php?pid=952305#p952305*
 
 **<u>Today's vocabulary word</u>**
 
