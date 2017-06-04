@@ -1,5 +1,7 @@
 Welcome to The World According To [Brian](https://www.cs.berkeley.edu/~bh/)!
 
+Perhaps you'd be interested in how Brian [is indirectly the cause of all computer science, the public license, and (Net)Hack](https://github.com/liam4/the-world-according-to-brian/wiki/Brian-is-indirectly-the-cause-of-all-computer-science,-the-public-license,-and-(Net)Hack)?
+
 (..oh, and [Jens](https://github.com/jmoenig/), occasionally)
 
 ## List of [Snap<em>!</em>](http://snap.berkeley.edu/), [BYOB](http://snap.berkeley.edu/old-byob.html), or [Scratch](https://scratch.mit.edu) related pages:
@@ -16,6 +18,8 @@ Welcome to The World According To [Brian](https://www.cs.berkeley.edu/~bh/)!
 * [Unobvious BYOB 3 features](https://github.com/liam4/the-world-according-to-brian/wiki/Unobvious-BYOB-3-features) explained by Jens
 
 ## List of other general world-related pages:
+
+* [Brian is indirectly the cause of all computer science, the public license, and (Net)Hack](https://github.com/liam4/the-world-according-to-brian/wiki/Brian-is-indirectly-the-cause-of-all-computer-science,-the-public-license,-and-(Net)Hack)
 
 * [Stereotypes](https://github.com/liam4/the-world-according-to-brian/wiki/Stereotypes), and an apology
 
