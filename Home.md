@@ -8,7 +8,7 @@ Perhaps you'd be interested in how Brian [is indirectly the cause of all compute
 
 * [BYOB3 speed improvements](https://github.com/liam4/the-world-according-to-brian/wiki/BYOB3-speed-improvements), and the issue with BYOB 2.99
 * [Continuations](https://github.com/liam4/the-world-according-to-brian/wiki/Continuations), as well as multiple examples and a general guide to continuations
-* [Higher order functions](https://github.com/liam4/the-world-according-to-brian/wiki/Higher-order-functions), and an example of them
+* [Higher order procedures](https://github.com/liam4/the-world-according-to-brian/wiki/Higher-order-procedures), and an example of them
 * [Offstage sprites](https://github.com/liam4/the-world-according-to-brian/wiki/Offstage-sprites), the beginning of a collaboration, and the definition of windows
 * [Predicates vs. Booleans](https://github.com/liam4/the-world-according-to-brian/wiki/Predicates-vs.-Booleans)
 * [Pro languages](https://github.com/liam4/the-world-according-to-brian/wiki/Pro-Languages), and the issue with them
