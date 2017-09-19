@@ -20,6 +20,7 @@ Perhaps you'd be interested in how Brian [is indirectly the cause of all compute
 ## List of other general world-related pages:
 
 * [Brian is indirectly the cause of all computer science, the public license, and (Net)Hack](https://github.com/liam4/the-world-according-to-brian/wiki/Brian-is-indirectly-the-cause-of-all-computer-science,-the-public-license,-and-(Net)Hack)
+* [Giving grades](https://github.com/towerofnix/the-world-according-to-brian/wiki/Giving-grades-or-not), or not
 * [Stereotypes](https://github.com/liam4/the-world-according-to-brian/wiki/Stereotypes), and an apology
 
 ## Other lists:
